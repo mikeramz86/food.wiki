@@ -14,10 +14,25 @@
 3. We pass a **CallBack** from the Parent to the Child so it can change that piece of state
 4. We will also pass down the specific state down `searchTerm` as a value prop inside the `TextInput`
 
-##Installing Axios
+## Installing Axios
 1. `npm install axios`
 
-##Creating GET and basic API set up
+## Creating GET and basic API set up
 1. Create new folder called **api**
 2. Create new file 
 3. follow api file boiler plate
+
+## API request
+1. create new state [results, setResults] = useState([])
+2. instead of writing code in you submit you can write a helper function to do that
+
+`const searchApi = {} => {`
+ `yelp.get('/search')`
+`}`
+3. whenever you make a network request it's an async operation. you can use the async function
+4. wait for some response to get back once that thing resolves with some sort of data we will asign the result to the response variable.
+5. the response variable will have some data from it (.data property) 
+6. use setter to switch state
+
+
+
