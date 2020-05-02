@@ -41,5 +41,13 @@
 4. add new `<Text>{errorMessage}</Text>`
 5. use ternary expression for conditional render: `{errorMessage ? <Text> {errorMessage}</Text> : null}`
 
+## Repetive calls when you set a call inside the component
+### Flow in SearchScreenComponent
+1. SearchScreen function is called
+2. searchAPI called immediately
+3. Make request to API
+4. Get serach results, call setter
+5. Updated state causes the component to rerender
 
+**Any time we call the setter function the function will get called again!!**
 
