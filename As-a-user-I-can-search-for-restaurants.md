@@ -34,5 +34,12 @@
 5. the response variable will have some data from it (.data property) 
 6. use setter to switch state
 
+## Create an error messages
+1. wrap helper function with `try {} catch(err) {}}`
+2. then you'll have to create a state in order to show it on screen `const [errorMessage, setErrorMessage] = useState('')`
+3. then inside catch you set the new state inside it `catch(error) {setErrorMessage()}`
+4. add new `<Text>{errorMessage}</Text>`
+5. use ternary expression for conditional render: `{errorMessage ? <Text> {errorMessage}</Text> : null}`
+
 
 
