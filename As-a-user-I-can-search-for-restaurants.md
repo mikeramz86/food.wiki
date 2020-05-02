@@ -50,4 +50,5 @@
 5. Updated state causes the component to rerender
 
 **Any time we call the setter function the function will get called again!!**
+**ANy time we want to do some initial state change inside our compoenent we will never call a function directly inside the component because we might easily be put inside an infinite loop**
 
